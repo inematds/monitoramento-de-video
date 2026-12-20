@@ -33,14 +33,15 @@ Download https://github.com/inematds/monitoramento-de-video, run the demo scene,
 
 ## The Process, from Start to Finish
 
-1. ⚙️ Install the dependencies with `pip install -r requirements.txt`
-2. ⚙️ Try the demo without a camera using `python3 demo.py && python3 vigia.py rodar --video demo/cena.mp4 --regras demo/regras.yaml --marcado`
-3. 🧠 Extract a frame from your camera footage with `python3 vigia.py quadro --video meu.mp4 --saida quadro.jpg`
-4. 🧠 Copy `regras.exemplo.yaml` to `regras.yaml` and use the grid on the frame to adjust the zones
-5. ⚙️ Test with a recording using `python3 vigia.py rodar --video meu.mp4 --regras regras.yaml --marcado`
-6. 🧠 Review `saida/relatorio.html` and `saida/marcado.mp4`, then adjust `limiar`, `area_min`, and the duration in seconds
-7. ⚙️ Connect to the camera with `python3 vigia.py rodar --video "rtsp://…" --regras regras.yaml --ao-avisar "seu-comando"`
-8. ⚙️ Update the catalog of ideas with `python3 catalogo.py catalogo/canal.txt`
+1. ⚙️ Download the kit with `git clone https://github.com/inematds/monitoramento-de-video && cd monitoramento-de-video`
+2. ⚙️ Install in an isolated environment with `python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt`. Tested on Linux only. On Windows, the equivalent would use `py` in place of `python3` (untested).
+3. ⚙️ Try it without a camera using `python3 demo.py && python3 vigia.py rodar --video demo/cena.mp4 --regras demo/regras.yaml --marcado`
+4. 🧠 Capture a frame from your camera with `python3 vigia.py quadro --video meu.mp4 --saida quadro.jpg`
+5. 🧠 Copy `regras.exemplo.yaml` to `regras.yaml` and adjust the zones using the grid on the frame
+6. ⚙️ Test it on a recording with `python3 vigia.py rodar --video meu.mp4 --regras regras.yaml --marcado`
+7. 🧠 Review `saida/relatorio.html` and `saida/marcado.mp4`, then adjust `limiar`, `area_min`, and the timing values in seconds
+8. ⚙️ Connect to the camera with `python3 vigia.py rodar --video "rtsp://…" --regras regras.yaml --ao-avisar "seu-comando"`
+9. ⚙️ Update the idea catalog with `python3 catalogo.py catalogo/canal.txt`
 
 ## Limitations
 

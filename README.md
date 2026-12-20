@@ -39,14 +39,15 @@ Baixe https://github.com/inematds/monitoramento-de-video, rode a cena de demonst
 
 ## O processo, do início ao fim
 
-1. ⚙️ Instalar: `pip install -r requirements.txt`
-2. ⚙️ Experimentar sem câmera: `python3 demo.py && python3 vigia.py rodar --video demo/cena.mp4 --regras demo/regras.yaml --marcado`
-3. 🧠 Tirar um quadro da sua câmera: `python3 vigia.py quadro --video meu.mp4 --saida quadro.jpg`
-4. 🧠 Copiar `regras.exemplo.yaml` para `regras.yaml` e ajustar as zonas pela grade do quadro
-5. ⚙️ Testar numa gravação: `python3 vigia.py rodar --video meu.mp4 --regras regras.yaml --marcado`
-6. 🧠 Conferir `saida/relatorio.html` e `saida/marcado.mp4`; ajustar `limiar`, `area_min` e os segundos
-7. ⚙️ Ligar na câmera: `python3 vigia.py rodar --video "rtsp://…" --regras regras.yaml --ao-avisar "seu-comando"`
-8. ⚙️ Atualizar o catálogo de ideias: `python3 catalogo.py catalogo/canal.txt`
+1. ⚙️ Baixar o kit: `git clone https://github.com/inematds/monitoramento-de-video && cd monitoramento-de-video`
+2. ⚙️ Instalar num ambiente isolado: `python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt`. Testado só em Linux; no Windows o equivalente seria `py` no lugar de `python3` (não testado).
+3. ⚙️ Experimentar sem câmera: `python3 demo.py && python3 vigia.py rodar --video demo/cena.mp4 --regras demo/regras.yaml --marcado`
+4. 🧠 Tirar um quadro da sua câmera: `python3 vigia.py quadro --video meu.mp4 --saida quadro.jpg`
+5. 🧠 Copiar `regras.exemplo.yaml` para `regras.yaml` e ajustar as zonas pela grade do quadro
+6. ⚙️ Testar numa gravação: `python3 vigia.py rodar --video meu.mp4 --regras regras.yaml --marcado`
+7. 🧠 Conferir `saida/relatorio.html` e `saida/marcado.mp4`; ajustar `limiar`, `area_min` e os segundos
+8. ⚙️ Ligar na câmera: `python3 vigia.py rodar --video "rtsp://…" --regras regras.yaml --ao-avisar "seu-comando"`
+9. ⚙️ Atualizar o catálogo de ideias: `python3 catalogo.py catalogo/canal.txt`
 
 ## Limites
 

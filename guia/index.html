@@ -325,7 +325,7 @@
 <span class="marcao"><span class="nm">Câmera que Avisa</span> <span class="esp">Monitoramento de vídeo por regras</span></span><span class="vh">: </span>
 <span class="manchete"><span class="l">A sua câmera grava tudo.</span> <span class="l">E não avisa de nada.</span> <span class="l"><em>Faça ela te avisar.</em></span></span>
 </h1>
-<p class="lead">Você só descobre o problema quando vai rever a gravação. Com este kit, você marca na imagem onde importa e diz o que esperar ali. Quando acontece, o aviso aparece no seu computador.</p>
+<p class="lead">Você só descobre o problema quando vai rever a gravação. Com este kit, você marca na imagem onde importa e diz o que esperar ali. Quando acontece, o aviso sai como uma linha de texto na janela do computador e entra num relatório com a hora. Mensagem no celular só se você ligar um programa seu.</p>
 </div>
 <figure class="f2"><img alt="Câmera que Avisa: câmera de parede ao lado de um monitor com uma linha e uma área marcadas" height="788" src="assets/banner.jpg" width="1400"/></figure>
 <div class="h-bot">
@@ -403,8 +403,8 @@
 </article>
 <article class="passo">
 <header><span class="n">4</span><h3>Ele fica ligado na câmera</h3></header>
-<div class="quem"><span class="tag prog">O programa</span><p>Cada aviso aparece na tela na hora. Se você quiser, ele também chama um programa seu.</p></div>
-<p class="porque"><span>Por quê</span> É o que troca “rever a gravação” por “saber quando aconteceu”. O computador precisa ficar ligado.</p>
+<div class="quem"><span class="tag prog">O programa</span><p>Cada aviso vira uma linha de texto na janela do computador, na hora. Ao fim da leitura, sai o relatório com a hora e o motivo de cada um. Mensagem no celular o kit não manda sozinho: ele chama um comando seu, e você (ou a IA) escolhe qual.</p></div>
+<p class="porque"><span>Por quê</span> É o que troca “rever a gravação” por “saber quando aconteceu”. O computador precisa ficar ligado e você precisa olhar a janela ou ligar o seu comando.</p>
 </article>
 </div>
 </div></section>
@@ -412,7 +412,7 @@
 <section id="jeitos"><div class="wrap">
 <p class="kicker">As 6 regras</p>
 <h2>Seis coisas que a sua câmera pode avisar</h2>
-<p class="sub">Cada desenho mostra uma regra. São figuras, não imagens de uma câmera real. O programa vê manchas que mudaram, não sabe o que elas são.</p>
+<p class="sub">Cada desenho mostra uma regra. São figuras, não imagens de uma câmera real. A barra amarela é só o desenho do aviso: no kit, ele é uma linha de texto. O programa vê manchas que mudaram, não sabe o que elas são.</p>
 <div class="jeitos-l">
 <article class="jeito-l">
 <div class="scan" data-cena="5"><div class="ctl"><span>Portão visto de cima</span><button data-btn="" type="button">Pausar</button></div><div class="cv"><i class="fio"></i><i class="bl p1" data-at="1"></i><i class="bl p2" data-at="2"></i><i class="bl p3" data-at="3"></i><b class="av" data-at="4">portão: cruzou · 1,8 s</b></div></div>
@@ -555,7 +555,7 @@
 <h3>O kit não promete</h3>
 <ul class="lista">
 <li><div><strong>Segurança nem vigia.</strong><span>Ele não substitui uma pessoa, nem cuidado com criança ou emergência.</span></div></li>
-<li><div><strong>Mensagem no celular pronta.</strong><span>Ele avisa no computador. Mandar para o celular é um passo a mais, com um programa seu.</span></div></li>
+<li><div><strong>Mensagem no celular pronta.</strong><span>Ele escreve o aviso na janela de texto do computador e no relatório. Mandar para o celular é um passo a mais, com um programa seu.</span></div></li>
 <li><div><strong>Funcionar na sua câmera sem ajuste.</strong><span>Só foi testado em vídeo inventado pelo computador.</span></div></li>
 <li><div><strong>Uso sem regra de convivência.</strong><span>Avise quem é filmado e siga a LGPD, a lei brasileira de dados pessoais.</span></div></li>
 </ul>
@@ -566,6 +566,7 @@
 <section id="comecar"><div class="wrap"><div class="col">
 <p class="kicker">Na prática</p>
 <h2>Para começar, cole este pedido na sua IA</h2>
+<p class="sub">Este caminho pede o Claude Code ou o Codex, ou alguém que abra o terminal (a janela de texto do computador) para você. Sem isso, o guia e o <a href="https://github.com/inematds/monitoramento-de-video/blob/main/CATALOGO.md" target="_blank" rel="noopener">catálogo</a> ainda ajudam a decidir o que pedir a quem instala.</p>
 <ol class="tres">
 <li><p>Abra o Claude Code ou o Codex numa pasta sua.</p></li>
 <li><p>Cole o pedido. Primeiro a IA mostra a cena de teste, sem usar a sua câmera.</p></li>
@@ -579,7 +580,9 @@
 </div>
 <pre id="pedidoTxt">Baixe https://github.com/inematds/monitoramento-de-video, rode a cena de demonstração e mostre o relatório. Antes de instalar qualquer coisa, me diga o que vai instalar e espere o meu sim. Depois tire um quadro do meu vídeo, me ajude a marcar as zonas e escreva o meu regras.yaml.</pre>
 </div>
+<p class="mut fonte">No pedido, “zona” é a parte da imagem que importa para você, e regras.yaml é o pequeno arquivo de texto onde as regras ficam escritas.</p>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<figure class="largo" style="margin:28px 0 0"><img alt="Quadro marcado da cena de teste, as cinco linhas que o kit escreveu no terminal e o relatório" height="413" loading="lazy" src="assets/exemplo-real.jpg" width="1100"/><figcaption class="mut fonte">Um exemplo real: a cena de teste de 12 segundos. À esquerda, um quadro do vídeo marcado pelo kit; à direita, o que ele escreveu no terminal e no relatório.</figcaption></figure>
 <div class="cartoes3">
 <div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Veja as <a href="#jeitos">6 regras desenhadas</a> e o <a href="https://github.com/inematds/monitoramento-de-video/blob/main/CATALOGO.md" target="_blank" rel="noopener">catálogo de ideias</a> (em português, com os nomes como estão no canal).</p></div>
 <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador nem versão online. O repositório é <a href="https://github.com/inematds/monitoramento-de-video" target="_blank" rel="noopener">github.com/inematds/monitoramento-de-video</a>.</p></div>
@@ -610,7 +613,7 @@
 <p class="kicker">Perguntas</p>
 <h2>Perguntas antes de começar</h2>
 <div class="faq">
-<details><summary>Preciso programar?</summary><p>Não para o primeiro teste: você cola o pedido e responde à IA. Para deixar ligado o dia inteiro, vale a ajuda de quem entende do seu computador.</p></details>
+<details><summary>Preciso programar?</summary><p>Programar, não. Mas o primeiro teste pede um assistente de IA de programação (Claude Code ou Codex) já instalado, ou alguém que abra o terminal para você. Sem nenhum dos dois, o guia e o catálogo ainda ajudam: servem para decidir o que pedir a quem instala. Para deixar ligado o dia inteiro, vale a ajuda de quem entende do seu computador.</p></details>
 <details><summary>Custa alguma coisa?</summary><p>O kit é grátis e aberto. A IA que ajuda a montar (Claude Code ou Codex) é paga à parte, pela assinatura. A análise do vídeo não usa serviço pago.</p></details>
 <details><summary>A imagem vai para a internet?</summary><p>O programa do kit analisa no seu computador e não envia o vídeo. Se você mostrar um quadro para a IA ajudar a marcar, essa foto vai para o serviço da IA: escolha uma sem pessoas.</p></details>
 <details><summary>Funciona de noite?</summary><p>Depende do que a câmera enxerga. Imagem muito escura vira aviso de câmera tapada, se essa regra estiver ligada. Teste com uma gravação da noite antes.</p></details>

@@ -33,14 +33,15 @@ Descarga https://github.com/inematds/monitoramento-de-video, ejecuta la escena d
 
 ## El proceso, de principio a fin
 
-1. ⚙️ Instala las dependencias: `pip install -r requirements.txt`
-2. ⚙️ Prueba sin cámara: `python3 demo.py && python3 vigia.py rodar --video demo/cena.mp4 --regras demo/regras.yaml --marcado`
-3. 🧠 Extrae un fotograma de tu cámara: `python3 vigia.py quadro --video meu.mp4 --saida quadro.jpg`
-4. 🧠 Copia `regras.exemplo.yaml` a `regras.yaml` y ajusta las zonas con la cuadrícula del fotograma
-5. ⚙️ Prueba con una grabación: `python3 vigia.py rodar --video meu.mp4 --regras regras.yaml --marcado`
-6. 🧠 Revisa `saida/relatorio.html` y `saida/marcado.mp4` y ajusta `limiar`, `area_min` y los segundos
-7. ⚙️ Conecta la cámara: `python3 vigia.py rodar --video "rtsp://…" --regras regras.yaml --ao-avisar "seu-comando"`
-8. ⚙️ Actualiza el catálogo de ideas: `python3 catalogo.py catalogo/canal.txt`
+1. ⚙️ Descarga el kit: `git clone https://github.com/inematds/monitoramento-de-video && cd monitoramento-de-video`
+2. ⚙️ Instala las dependencias en un entorno aislado: `python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt`. Solo se probó en Linux. En Windows, el equivalente sería usar `py` en lugar de `python3` (sin probar).
+3. ⚙️ Prueba el kit sin cámara: `python3 demo.py && python3 vigia.py rodar --video demo/cena.mp4 --regras demo/regras.yaml --marcado`
+4. 🧠 Extrae un fotograma de tu cámara: `python3 vigia.py quadro --video meu.mp4 --saida quadro.jpg`
+5. 🧠 Copia `regras.exemplo.yaml` a `regras.yaml` y ajusta las zonas con la cuadrícula del fotograma.
+6. ⚙️ Haz una prueba con una grabación: `python3 vigia.py rodar --video meu.mp4 --regras regras.yaml --marcado`
+7. 🧠 Revisa `saida/relatorio.html` y `saida/marcado.mp4` y ajusta `limiar`, `area_min` y los segundos.
+8. ⚙️ Conecta el monitor a tu cámara: `python3 vigia.py rodar --video "rtsp://…" --regras regras.yaml --ao-avisar "seu-comando"`
+9. ⚙️ Actualiza el catálogo de ideas: `python3 catalogo.py catalogo/canal.txt`
 
 ## Límites
 
