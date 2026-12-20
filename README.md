@@ -1,0 +1,68 @@
+# Câmera que Avisa: monitoramento de vídeo por regras
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## O que é
+
+Sua câmera grava tudo e não te avisa de nada. Este kit faz ela avisar: você marca no quadro onde importa e escreve a
+regra (cruzou a linha, tem movimento na área, alguém ficou parado, o tanque encheu, a câmera foi tapada). Serve para
+loja, oficina, sítio, garagem, depósito. Roda no seu computador com um vídeo, a webcam ou uma câmera IP, sem modelo de
+IA. Precisa de Python e de uma câmera ou gravação.
+
+A ideia veio de olhar os 135 vídeos curtos do canal [OpenViewer](https://www.tiktok.com/@openviewer), que mostra um
+caso de visão computacional por dia. O [catálogo](CATALOGO.md) separa o que cada ideia pede: o que dá para começar com
+regra simples, o que precisa de um detector de objetos e o que precisa de modelo especializado. É o método "IA no lugar
+certo": regra simples primeiro, IA só onde reconhecer faz diferença. Este kit não é do OpenViewer nem usa o código dele.
+
+## Começar pedindo à sua IA
+
+```
+Baixe https://github.com/inematds/monitoramento-de-video, rode a cena de demonstração, mostre o relatório.
+Depois tire um quadro do meu vídeo, me ajude a marcar as zonas e escreva o meu regras.yaml.
+```
+
+## As regras
+
+| tipo | avisa quando | campos |
+|---|---|---|
+| `linha` | algo cruza a linha | `pontos`, `so_sentido` (opcional) |
+| `movimento` | há movimento na área | `zona`, `fracao` |
+| `permanencia` | alguém ou algo fica na área | `zona`, `segundos` |
+| `nivel` | o líquido ou material passa da marca | `zona`, `limite`, `hsv_min`/`hsv_max` ou `escuro_ate` |
+| `cor` | uma cor aparece na área | `zona`, `hsv_min`, `hsv_max` |
+| `tampada` | a câmera escurece, é coberta ou virada | `segundos` |
+
+## O processo, do início ao fim
+
+1. ⚙️ Instalar: `pip install -r requirements.txt`
+2. ⚙️ Experimentar sem câmera: `python3 demo.py && python3 vigia.py rodar --video demo/cena.mp4 --regras demo/regras.yaml --marcado`
+3. 🧠 Tirar um quadro da sua câmera: `python3 vigia.py quadro --video meu.mp4 --saida quadro.jpg`
+4. 🧠 Copiar `regras.exemplo.yaml` para `regras.yaml` e ajustar as zonas pela grade do quadro
+5. ⚙️ Testar numa gravação: `python3 vigia.py rodar --video meu.mp4 --regras regras.yaml --marcado`
+6. 🧠 Conferir `saida/relatorio.html` e `saida/marcado.mp4`; ajustar `limiar`, `area_min` e os segundos
+7. ⚙️ Ligar na câmera: `python3 vigia.py rodar --video "rtsp://…" --regras regras.yaml --ao-avisar "seu-comando"`
+8. ⚙️ Atualizar o catálogo de ideias: `python3 catalogo.py catalogo/canal.txt`
+
+## Limites
+
+- Não reconhece o que é a coisa: vê que algo mudou na imagem. Sombra forte, chuva e troca de luz podem disparar.
+- A comparação é com um quadro de fundo fixo (o primeiro, ou o arquivo em `fundo:`). Se a cena muda, troque o fundo.
+- Não identifica ninguém. Avise quem é filmado e siga a LGPD; câmera não substitui cuidado com criança ou emergência.
+- O catálogo é separado pelo título de cada vídeo, sem testar o que o canal mostra.
+- Testado em vídeo sintético (`tests/`). Câmera real pede ajuste das zonas e dos limiares.
+
+Parentes: [monitoramento-humano](https://github.com/inematds/monitoramento-humano) (conta pessoas e mapa de calor),
+[monitor-de-obra](https://github.com/inematds/monitor-de-obra), [vigia-de-loja](https://github.com/inematds/vigia-de-loja).
+
+## Instalação técnica
+
+Python 3.10+, `opencv-python-headless`, `numpy`, `pyyaml`. Testes: `python3 -m unittest tests.test_vigia`.
+
+| arquivo | o quê |
+|---|---|
+| `vigia.py` | o motor das regras e o relatório |
+| `demo.py` | gera a cena de demonstração |
+| `catalogo.py` | gera o `CATALOGO.md` |
+| `regras.exemplo.yaml` | ponto de partida das suas regras |
+
+Licença MIT. INEMA.CLUB: https://inema.club

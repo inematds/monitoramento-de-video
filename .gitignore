@@ -1,0 +1,6 @@
+__pycache__/
+demo/
+saida/
+regras.yaml
+*.mp4
+.venv/

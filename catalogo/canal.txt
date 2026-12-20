@@ -1,0 +1,135 @@
+7721366624720162056|20261220|31|799|Vessel (ship / boat) detection #ai #camera #vms #model #yolo 
+7720985847738289409|20261219|16|73700|Tomato detect & ripeness grading #ai #camera #vms #model #yolo 
+7720613651736022324|20261218|11|63400|Decoding What They Are Writing #ai #camera #vms #model #yolo 
+7720245248407915782|20261217|14|9224|Pallet Loading Counter #ai #camera #vms #model #yolo 
+7719881176021765377|20261216|18|5083|AI counts & classifies every vehicle #ai #camera #vms #model #yolo 
+7719505225266040116|20261215|13|1984|Blacklist plate alert #ai #camera #vms #model #yolo 
+7719133975075228929|20261214|11|14800|Parking gate control #ai #camera #vms #model #yolo 
+7718766481118465332|20261213|13|6299|Checkout Queue Analytics #ai #camera #vms #model #yolo 
+7718394088445332788|20261212|19|1213|VMS AI #ai #camera #vms #model #yolo 
+7718020532121193780|20261211|15|4088|AI Camera #ai #camera #vms #model #yolo 
+7717655924911000884|20261210|23|6363|Store theft monitor #ai #camera #vms #model #yolo 
+7717282889469070598|20261209|12|2671|Accident & Congestion Detection #ai #camera #vms #model #yolo 
+7716917800501087508|20261208|11|4265|Bus passenger counter #ai #camera #vms #model #yolo 
+7716186342245289217|20261206|9|7654|peopel counting #ai #camera #model #vms #yolo 
+7715794511284194561|20261205|23|1483|Detected climbing a fence #ai #camera #vms #model #yolo 
+7715419524148874502|20261204|14|11100|Detecting electric motor faults by sound #ai #camera #model #vms #yolo 
+7715032056924851476|20261203|16|8403|water level reading #ai #camera #vms #model #yolo 
+7714678763392486662|20261202|11|7540|Alert on the person who stays, not on everyone who walks by. #ai #cam...
+7714311332547333428|20261201|8|19000|Nursery Plant Counting #ai #vms #camera #model #yolo 
+7713957439061626113|20261130|12|1464|color recognition #ai #camera #vms #model #yolo 
+7713204656494677269|20261128|13|7733|Traffic sign recognition #ai #camera #model #yolo #vms 
+7712825570475691265|20261127|14|3600|tomato detection #tomato #ai #camera #yolo #model
+7712453396644728084|20261126|22|962|Smart Alerts #ai #model #vms #yolo #camera 
+7712083813580557588|20261125|17|10800|Vision Analytics #vision #ai #camera #yolo #model 
+7711713879096659220|20261124|8|4481|water meter #watermeter #ai #camera #yolo #python 
+7711336683647552820|20261123|16|2932|bird detection #ai #model #camera #yolo #python 
+7710993678227000597|20261122|11|3963|apple detection #ai #camera #model #yolo #python 
+7710595485823733013|20261121|12|12000|Plant detection #ai #camera #model #yolo #python 
+7710235448521608468|20261120|74|1813|Building an AI Pipeline for Intelligent Object Search #ai #camera #mo...
+7709853168489745684|20261119|74|4591|Lying down isn't falling. Your AI should know the difference. #fall #...
+7709489320041680148|20261118|13|1626|Brick counting #ai #camera #model #yolo #python 
+7709110020016737556|20261117|17|18300|plant detection #ai #model #camera #yolo #python 
+7708738961115499796|20261116|29|1447|fish counting #ai #camera #model #yolo #python 
+7708373856204885269|20261115|74|2681|[AiCamera] WebRTC P2P Camera #webrtc #ai #camera #yolo #p2p 
+7707631502368001300|20261113|15|1373|AI VMS (Phát hiện vượt đèn đỏ và gửi thông báo tức thời về Telegram) ...
+7707236042394406165|20261112|21|4093|Aircraft detection #drone #ai #model #camera #yolo 
+7706887504351218964|20261111|49|1191|One platform, every computer vision task #ai #model #camera #yolo #pl...
+7706522116140567814|20261110|15|2449|#ai #model #camera #yolo #python 
+7705408562142530837|20261107|20|3495|ai vms counting #ai #model #camera #yolo #python 
+7705035085199772948|20261106|23|5054|AI VMS #ai #model #camera #yolo #python 
+7704685588934397205|20261105|50|2095|vms #vms #ai #model #yolo #camera 
+7704290083062418708|20261104|78|41000|ANPR and Brand #ai #model #camera #yolo #python 
+7703887918435159316|20261103|22|26600|Swimming pool #ai #model #camera #yolo #python 
+7703549183873010964|20261102|14|15800|alpr #alpr #ai #model #yolo #camera 
+7702434466253294900|20261030|16|2391|3D reconstruction #ai #camera #model #yolo #python 
+7702064081863249173|20261029|26|28900|Depth map #ai #model #camera #yolo #python 
+7701325402282691860|20261027|11|25500|Counting brick-pallet #pallet #ai #camera #yolo #model 
+7700949707396271380|20261026|10|9174|Littering Detection #ai #model #camera #yolo #python 
+7699466941878078726|20261022|20|2551|Parking #parking #ai #model #camera #yolo 
+7699105348954623252|20261021|12|8948|Plant Detection #ai #model #camera #yolo #python 
+7697610442092465428|20261017|30|31400|counting pig #pig #ai #camera #model #yolo 
+7697238891694148884|20261016|11|13900|counting geese #ai #model #camera #yolo #python 
+7696862632338410772|20261015|16|10800|Book spine titles #ai #model #camera #yolo #python 
+7696511258207587605|20261014|23|7927|UAV Detection #uav #ai #camera #model #yolo 
+7696137536938200341|20261013|15|8880|Vehicle Detection #vehicle #ai #model #camera #yolo 
+7695751000673602836|20261012|21|908600|ppe detection #ppe #ai #camera #yolo #python 
+7695020103393348884|20261010|12|12300|Cow and goat detection #cow #ai #model #camera #yolo 
+7693901992296516884|20261007|12|45400|Red-light running detection #redlight #ai #model #camera #yolo
+7693154325828521237|20261005|23|6395|Industrial Camera Calibration and Testing with Free-Falling Particles...
+7690581416567934229|20260928|27|376800|License Plate Recognition #lpr #ai #camera #model #yolo 
+7689448435497454854|20260925|23|17500|Deployable Face Recognition #ai #camera #face #yolo #model 
+7689052248235658516|20260924|47|3895|Model toolkit — build your own CV model You do not need to be a devel...
+7688704930374356244|20260923|20|319400|Fall Detection #fall #ai #camera #model #yolo 
+7688329001428978964|20260922|18|8933|Drone Detection #drone #uav #ai #camera #yolo 
+7687213727237590293|20260919|19|20400|crack detection #ai #camera #yolo #programming #model 
+7686851385983290644|20260918|38|6712|ir lpr #lpr #ai #camera #yolo #python 
+7686482430747856149|20260917|28|17800|container code #ai #container #camera #yolo #python
+7686105000937917716|20260916|19|3427|Motor Nameplate #ocr #ai #camera #yolo #python 
+7685734205573106965|20260915|25|2631|#ai #computervision #camera #yolo #python 
+7685360609352764693|20260914|26|7768|remote and AI camera #ai #camera #computervision #yolo #python 
+7684991581442592021|20260913|19|9371|remote desktop #remote #ai #camera #yolo #python 
+7684628961199951125|20260912|23|9081|alpr #ai #camera #computervision #yolo #python 
+7684235397232168213|20260911|28|41500|Riverbank child safety #ai #camera #yolo #python #computervision 
+7683858609255959828|20260910|30|8946|realtime fire detection alert #fire #ai #camera #yolo #python 
+7683496534444428565|20260909|17|8373|Drone Object Detection #drone #ai #camera #yolo #python 
+7683154351589920021|20260908|14|11900|Railway Vehicle Alert #railway #ai #camera #yolo #python 
+7682754507452992788|20260907|14|11400|telegram alert #telegram #ai #camera #yolo #python 
+7682375751575801109|20260906|10|13800|multi lance vehicle counting #vehicle #ai #camera #yolo #python 
+7682005390099369236|20260905|14|91400|EP.01 - parking lot from above #parking #ai #camera #yolo #python 
+7681633127839796501|20260904|17|3560|rope skipping #ai #camera #yolo #computervision #python 
+7681262468332621077|20260903|10|22400|Pig Farrowing Detection #pig #ai #camera #yolo #deep 
+7680875219984207124|20260902|11|50500|License plate recognition #alpr #ai #camera #yolo #python 
+7680526652342045973|20260901|10|77600|People Counting at Store Entrance #people #ai #camera #yolo #store 
+7680167360032017685|20260831|10|89400|Container Number Recognition #container #ai #camera #yolo #python 
+7679794472573914388|20260830|10|178800|Detect tomatoes and classify ripeness #tomato #ai #camera #yolo #python 
+7679428351999905045|20260829|10|21900|Post-larvae Counting #ai #yolo #camera #programming #ml 
+7679054449226124564|20260828|18|24000|Piglet Squeal Detection #pig #ai #camera #yolo #programming 
+7678681041242000661|20260827|30|13400|recovery #recovery #ai #camera #yolo #python
+7678312371567234324|20260826|12|21100|count #ai #camera #opencv #yolo #python
+7677950760470023445|20260825|22|7338|Video Analytics EP.03-Face Recognition & Face Search #face #ai #camer...
+7677578419101519124|20260824|16|15500|Video Analytics EP.02-License Plate & Color Recognition #lpr #ai #cam...
+7677199832884251924|20260823|16|21900|Vehicle Access Control System #alpr #ai #camera #yolo #programming 
+7676458132041764117|20260821|11|4408|hand gesture control #ai #camera #yolo #programming #hand 
+7676259072416877845|20260820|22|262500|stroke detection #stroke #fall #ai #camera #programming 
+7675712312480681237|20260819|13|50700|baby cry detection #cry #ai #camera #yolo #programming 
+7675347360649628948|20260818|12|8937|drone object tracking #ai #camera #yolo #drone #python 
+7674972559837760788|20260817|8|23800|Quality Control Conveyor Line Monitor #ai #camera #python #yolo #prog...
+7674788170872999189|20260817|53|10100|#ai #camera #programming 
+7674583964442561812|20260816|11|8259|ai box #aibox #ai #camera #programming #c 
+7673870926986939669|20260814|10|215000|Face Recognition #facerecognition #ai #camera #programming #python 
+7673484917447118101|20260813|23|7767|Xiangqi #ai #yolo #camera #python #programming 
+7673116579847998741|20260812|11|112300|Barcode Detection and Recognition  #ai #yolo #camera #programming #py...
+7672743831732751636|20260811|11|30000|Early Wildfire Detection #wildfire #ai #yolo #camera #python 
+7672373736125091093|20260810|12|15400|Smoking Detection #smoking #ai #yolo #camera #programming 
+7672010594962115861|20260809|11|40100|Human Heatmap and Tracking #heatmap #ai #yolo #camera #programming 
+7671925025787727125|20260809|7|24600|Plate Restoration #lpr #ai #yolo #camera #programming 
+7671642269572713749|20260808|24|15400|Video Analytics #analytic #ai #yolo #camera #python 
+7671262602307144980|20260807|10|48800|Object Tracking and Route Mapping #tracking #ai #yolo #camera #progra...
+7670891875632532756|20260806|10|676600|Driver Drowsiness Detection #driver #ai #camera #yolo #programming 
+7670518178073677076|20260805|10|43600|Thermal Human Detection #ai #thermal #yolo #camera #python 
+7670153830419418388|20260804|9|1300000|Fall Detection and Alert #ai #fall #yolo #python #camera 
+7669779554017250581|20260803|14|11000|Video Synopsis #ai #camera #yolo #programming #python 
+7669413518868860180|20260802|12|28800|Human Intrusion Detection and Alert #ai #yolo #programming #python #c...
+7669043508736511253|20260801|13|46100|Early Fire Detection and Warning #ai #yolo #python #programming #camera 
+7668660975544962324|20260731|23|11500|Multi Camera Object Tracking #ai #tracking #python #yolo #programming 
+7668292031248174357|20260730|22|130800|Drowning Detection and Alert #ai #yolo #python #drowning #camera 
+7667925854709697813|20260729|22|30900|Vehicle Detection, Counting, Tracking and Speed Estimation #ai #vehic...
+7667556499094375701|20260728|22|366200|Construction Site PPE Detection #ai #yolo #python #ppe #programming 
+7667193536923766037|20260727|22|13000|Particle Counting & Classification #ai #yolo #python 
+7666823706706070804|20260726|20|232100|Pig Detection, Tracking, and Counting. #a #python #yolo
+7666447697062219029|20260725|14|7766|Koi Fish Detection #ai #computervision #yolo #python #dev 
+7666076765592292629|20260724|13|204000|Water Meter Reading #ai #computervision #yolo #python #dev 
+7665699094769290517|20260723|13|29700|Traffic Sign Detection and Recognition #ai #yolo #python 
+7665324561516236052|20260722|19|18700|License Plate and Vehicle Brand Recognition. (Đọc biển số xe và nhận ...
+7664944985455742229|20260721|14|56700|#ai #computervision #dev #programming #python 
+7664763741992520981|20260720|10|6764|Nhận dạng biển số xe tải tại một nhà máy #programming #dev #computerv...
+7664585337921867028|20260720|14|5277|#ai #computervision #dev #programming 
+7664470904457465109|20260720|14|6442|#computervision #python #ai #dev 
+7664031571875204373|20260719|13|14400|Face recognition #camera #ai #computervision #python 
+7663821232302902549|20260718|36|3665|Turn Any Camera into an AI Camera #camera #ai
+7658206876873608468|20260703|37|2372|[TẬP 1: AI KHÔNG THÔNG MINH NHƯ BẠN NGHĨ] 🤔💥 "AI không tự phát hiện r...
+7657514536668302613|20260701|16|2127|Send Files Directly. Fast. Private. No Limits. Transfer files directl...
+7656973465399938325|20260630|14|2001|
+7656774659660057877|20260629|43|1997|#remotedesktop #computervision #aicamera #itsystem #ithelpdesk 
+7656700533885127956|20260629|30|1818|Remote Access & AI-Powered #remotedesktop #computervision #aicamera 

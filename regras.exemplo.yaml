@@ -1,0 +1,11 @@
+# Coordenadas de 0 a 1. Use `python3 vigia.py quadro` para ver a grade sobre a sua imagem.
+limiar: 30            # diferença de brilho que conta como mudança
+area_min: 0.004       # mancha menor que isso é ignorada
+intervalo_alerta: 10  # segundos entre avisos repetidos da mesma regra
+# fundo: fundo.jpg    # foto do lugar vazio; sem isso, vale o primeiro quadro
+
+regras:
+  - {nome: portao, tipo: linha, pontos: [[0.5, 0.2], [0.5, 0.9]]}
+  - {nome: estoque, tipo: movimento, zona: [[0.6, 0.4], [0.95, 0.4], [0.95, 0.95], [0.6, 0.95]]}
+  - {nome: parado-na-porta, tipo: permanencia, zona: [[0.1, 0.4], [0.4, 0.4], [0.4, 0.95], [0.1, 0.95]], segundos: 30}
+  - {nome: camera-tampada, tipo: tampada, segundos: 3}
