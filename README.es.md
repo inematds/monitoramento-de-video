@@ -1,0 +1,69 @@
+# Cámara que Avisa: monitoreo de video por reglas
+
+[![Cámara que Avisa](guia/assets/banner-es.jpg)](https://inematds.github.io/monitoramento-de-video/guia/es/)
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## 📖 Guía de uso
+
+Guía completa (página de inicio y pasos): **https://inematds.github.io/monitoramento-de-video/guia/es/**
+
+## Qué es
+
+Tu cámara graba todo y no te avisa de nada. Este kit hace que te avise: marcas en la imagen la zona que te interesa y escribes la regla (algo cruzó la línea, hay movimiento en el área, alguien se quedó quieto, el tanque se llenó, la cámara quedó tapada). Sirve para tiendas, talleres, fincas, garajes y depósitos. Funciona en tu computadora con un video, una cámara web o una cámara IP, sin un modelo de IA. Necesitas Python y una cámara o una grabación.
+
+La idea surgió al ver los 135 videos cortos del canal [OpenViewer](https://www.tiktok.com/@openviewer), que muestra un caso de visión por computadora al día. El [catálogo](CATALOGO.md) clasifica las ideas según lo que requiere cada una: cuáles se pueden empezar con una regla simple, cuáles requieren un detector de objetos y cuáles necesitan un modelo especializado. Es el método «IA en el lugar correcto»: primero una regla simple y, solo cuando reconocer algo hace la diferencia, IA. Este kit es independiente de OpenViewer y no utiliza su código.
+
+## Empieza por pedírselo a tu IA
+
+```
+Descarga https://github.com/inematds/monitoramento-de-video, ejecuta la escena de demostración y muéstrame el informe. Antes de instalar nada, dime qué vas a instalar y espera a que te dé el visto bueno. Después extrae un fotograma de mi video, ayúdame a marcar las zonas y escribe mi archivo regras.yaml.
+```
+
+## Las reglas
+
+| tipo | avisa cuando | campos |
+|---|---|---|
+| `linha` | algo cruza la línea | `pontos`, `so_sentido` (opcional) |
+| `movimento` | hay movimiento en el área | `zona`, `fracao` |
+| `permanencia` | alguien o algo permanece en el área | `zona`, `segundos` |
+| `nivel` | el líquido o el material supera la marca | `zona`, `limite`, `hsv_min`/`hsv_max` o `escuro_ate` |
+| `cor` | aparece un color en el área | `zona`, `hsv_min`, `hsv_max` |
+| `tampada` | la imagen se oscurece o alguien tapa o gira la cámara | `segundos` |
+
+## El proceso, de principio a fin
+
+1. ⚙️ Instala las dependencias: `pip install -r requirements.txt`
+2. ⚙️ Prueba sin cámara: `python3 demo.py && python3 vigia.py rodar --video demo/cena.mp4 --regras demo/regras.yaml --marcado`
+3. 🧠 Extrae un fotograma de tu cámara: `python3 vigia.py quadro --video meu.mp4 --saida quadro.jpg`
+4. 🧠 Copia `regras.exemplo.yaml` a `regras.yaml` y ajusta las zonas con la cuadrícula del fotograma
+5. ⚙️ Prueba con una grabación: `python3 vigia.py rodar --video meu.mp4 --regras regras.yaml --marcado`
+6. 🧠 Revisa `saida/relatorio.html` y `saida/marcado.mp4` y ajusta `limiar`, `area_min` y los segundos
+7. ⚙️ Conecta la cámara: `python3 vigia.py rodar --video "rtsp://…" --regras regras.yaml --ao-avisar "seu-comando"`
+8. ⚙️ Actualiza el catálogo de ideas: `python3 catalogo.py catalogo/canal.txt`
+
+## Límites
+
+- Detecta cambios en la imagen sin reconocer qué los provocó. Una sombra intensa, la lluvia y los cambios de iluminación pueden activar alertas.
+- La comparación se hace con un fotograma de fondo fijo (el primero o el archivo indicado en `fundo:`). Si cambia la escena, cambia el fondo.
+- No identifica a nadie. Avisa a las personas que grabes y cumple con la LGPD. Una cámara no sustituye la supervisión de niños ni la atención de emergencias.
+- El catálogo clasifica cada video por su título, sin poner a prueba lo que muestra el canal.
+- Se hicieron 8 pruebas con video sintético (`tests/`). Cubren las reglas de línea, movimiento, permanencia, nivel y cámara tapada en la escena de demostración, además del rechazo de una regla mal escrita y el cálculo del cruce. La regla de color no tiene una prueba propia. Si usas una cámara real, ajusta las zonas y los umbrales.
+
+Para construirlo desde cero, consulta [PLAYBOOK.md](PLAYBOOK.md).
+
+Proyectos relacionados: [monitoramento-humano](https://github.com/inematds/monitoramento-humano) (conteo de personas y mapa de calor),
+[monitor-de-obra](https://github.com/inematds/monitor-de-obra), [vigia-de-loja](https://github.com/inematds/vigia-de-loja).
+
+## Instalación técnica
+
+Python 3.10+, `opencv-python-headless`, `numpy`, `pyyaml`. Ejecuta las pruebas con `python3 -m unittest tests.test_vigia`.
+
+| archivo | función |
+|---|---|
+| `vigia.py` | ejecuta las reglas y genera el informe |
+| `demo.py` | genera la escena de demostración |
+| `catalogo.py` | genera `CATALOGO.md` |
+| `regras.exemplo.yaml` | sirve de punto de partida para tus reglas |
+
+Licencia MIT. INEMA.CLUB: https://inema.club

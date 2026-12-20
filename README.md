@@ -1,6 +1,12 @@
 # Câmera que Avisa: monitoramento de vídeo por regras
 
+[![Câmera que Avisa](guia/assets/banner.jpg)](https://inematds.github.io/monitoramento-de-video/guia/)
+
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## 📖 Guia de uso
+
+Guia completo (landing + passo a passo): **https://inematds.github.io/monitoramento-de-video/guia/**
 
 ## O que é
 
@@ -17,8 +23,7 @@ certo": regra simples primeiro, IA só onde reconhecer faz diferença. Este kit 
 ## Começar pedindo à sua IA
 
 ```
-Baixe https://github.com/inematds/monitoramento-de-video, rode a cena de demonstração, mostre o relatório.
-Depois tire um quadro do meu vídeo, me ajude a marcar as zonas e escreva o meu regras.yaml.
+Baixe https://github.com/inematds/monitoramento-de-video, rode a cena de demonstração e mostre o relatório. Antes de instalar qualquer coisa, me diga o que vai instalar e espere o meu sim. Depois tire um quadro do meu vídeo, me ajude a marcar as zonas e escreva o meu regras.yaml.
 ```
 
 ## As regras
@@ -49,7 +54,9 @@ Depois tire um quadro do meu vídeo, me ajude a marcar as zonas e escreva o meu 
 - A comparação é com um quadro de fundo fixo (o primeiro, ou o arquivo em `fundo:`). Se a cena muda, troque o fundo.
 - Não identifica ninguém. Avise quem é filmado e siga a LGPD; câmera não substitui cuidado com criança ou emergência.
 - O catálogo é separado pelo título de cada vídeo, sem testar o que o canal mostra.
-- Testado em vídeo sintético (`tests/`). Câmera real pede ajuste das zonas e dos limiares.
+- Testado em vídeo sintético (`tests/`): 8 testes, que cobrem as regras de linha, movimento, permanência, nível e câmera tapada na cena de demonstração, a recusa de regra mal escrita e o cálculo do cruzamento. A regra de cor não tem teste próprio. Câmera real pede ajuste das zonas e dos limiares.
+
+Construir do zero: [PLAYBOOK.md](PLAYBOOK.md).
 
 Parentes: [monitoramento-humano](https://github.com/inematds/monitoramento-humano) (conta pessoas e mapa de calor),
 [monitor-de-obra](https://github.com/inematds/monitor-de-obra), [vigia-de-loja](https://github.com/inematds/vigia-de-loja).
