@@ -37,6 +37,28 @@ Baixe https://github.com/inematds/monitoramento-de-video, rode a cena de demonst
 | `cor` | uma cor aparece na área | `zona`, `hsv_min`, `hsv_max` |
 | `tampada` | a câmera escurece, é coberta ou virada | `segundos` |
 
+## O que vem no kit
+
+Este kit serve para fazer a sua câmera avisar quando algo muda no ponto da imagem que você marcou, sem você ter de rever a gravação inteira. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Programa que olha o vídeo](vigia.py)**: compara cada imagem com a cena inicial, ou com uma foto do lugar vazio, e escreve um aviso quando uma regra é atendida.
+- **[Seis tipos de regra](vigia.py)**: avisa de linha cruzada, movimento, algo parado na área, nível, cor marcada e câmera tapada.
+- **[Imagem com grade](vigia.py)**: tira uma foto do seu vídeo e desenha uma grade numerada, que ajuda a marcar a área de cada regra.
+- **[Modelo de regras](regras.exemplo.yaml)**: traz quatro regras preenchidas (linha, movimento, algo parado e câmera tapada) que você ajusta à sua imagem.
+- **[Relatório dos avisos](vigia.py)**: lista, quando o programa termina, o segundo do vídeo, a regra e o que houve; também sai em planilha.
+- **[Vídeo marcado](vigia.py)**: grava, se você pedir, uma cópia do vídeo com as áreas, as linhas e o que mudou desenhados por cima.
+- **[Ligação com outro programa](vigia.py)**: chama um programa seu a cada aviso e passa a regra, o motivo e o segundo; o envio ao celular fica por sua conta.
+
+**O que vem junto**
+
+- **[Cena de demonstração](demo.py)**: cria um vídeo inventado de 12 segundos, já com cinco regras, e deixa você experimentar sem câmera.
+- **[Catálogo de 135 ideias](CATALOGO.md)**: separa ideias de câmera inteligente pelo título: as que dão para começar aqui e as que pedem IA de reconhecimento.
+- **[Gerador do catálogo](catalogo.py)**: refaz o catálogo a partir de uma lista de vídeos em texto, que já vem junto e você pode atualizar.
+- **[Manual para construir do zero](PLAYBOOK.md)**: mostra como montar o programa desde a pasta vazia, com pedidos para copiar na IA e testes em várias etapas.
+- **[Testes automáticos](tests/test_vigia.py)**: confere cinco das seis regras na cena inventada e a recusa de regra mal escrita; a regra de cor fica sem teste.
+
 ## O processo, do início ao fim
 
 1. ⚙️ Baixar o kit: `git clone https://github.com/inematds/monitoramento-de-video && cd monitoramento-de-video`

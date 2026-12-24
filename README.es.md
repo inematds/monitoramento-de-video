@@ -31,6 +31,28 @@ Descarga https://github.com/inematds/monitoramento-de-video, ejecuta la escena d
 | `cor` | aparece un color en el área | `zona`, `hsv_min`, `hsv_max` |
 | `tampada` | la imagen se oscurece o alguien tapa o gira la cámara | `segundos` |
 
+## Qué incluye el kit
+
+Este kit te ayuda a hacer que tu cámara te avise cuando algo cambia en el punto de la imagen que marcaste, sin que tengas que volver a ver toda la grabación. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Programa que mira el video](vigia.py)**: compara cada imagen con la escena inicial, o con una foto del lugar vacío, y escribe un aviso cuando se cumple una regla.
+- **[Seis tipos de regla](vigia.py)**: avisa de línea cruzada, movimiento, algo quieto en el área, nivel, color marcado y cámara tapada.
+- **[Imagen con cuadrícula](vigia.py)**: toma una foto de tu video y dibuja una cuadrícula numerada, que ayuda a marcar el área de cada regla.
+- **[Plantilla de reglas](regras.exemplo.yaml)**: trae cuatro reglas ya completas (línea, movimiento, algo quieto y cámara tapada) que ajustas a tu imagen.
+- **[Informe de los avisos](vigia.py)**: enumera, cuando el programa termina, el segundo del video, la regla y lo que pasó; también se genera como hoja de cálculo.
+- **[Video marcado](vigia.py)**: graba, si lo pides, una copia del video con las áreas, las líneas y lo que cambió dibujados encima.
+- **[Conexión con otro programa](vigia.py)**: llama a un programa tuyo en cada aviso y le pasa la regla, el motivo y el segundo; el envío al celular corre por tu cuenta.
+
+**Lo que viene incluido**
+
+- **[Escena de demostración](demo.py)**: crea un video inventado de 12 segundos, ya con cinco reglas, y te deja probar sin cámara.
+- **[Catálogo de 135 ideas (en portugués)](CATALOGO.md)**: separa ideas de cámara inteligente según el título: las que puedes empezar aquí y las que requieren IA de reconocimiento.
+- **[Generador del catálogo](catalogo.py)**: rehace el catálogo a partir de una lista de videos en texto, que ya viene incluida y puedes actualizar.
+- **[Manual para construir desde cero (en portugués)](PLAYBOOK.md)**: muestra cómo armar el programa desde la carpeta vacía, con pedidos para copiar en la IA y pruebas en varias etapas.
+- **[Pruebas automáticas](tests/test_vigia.py)**: verifican cinco de las seis reglas en la escena inventada y el rechazo de una regla mal escrita; la regla de color queda sin prueba.
+
 ## El proceso, de principio a fin
 
 1. ⚙️ Descarga el kit: `git clone https://github.com/inematds/monitoramento-de-video && cd monitoramento-de-video`

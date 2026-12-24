@@ -31,6 +31,28 @@ Download https://github.com/inematds/monitoramento-de-video, run the demo scene,
 | `cor` | a color appears in the area | `zona`, `hsv_min`, `hsv_max` |
 | `tampada` | the camera image goes dark, or the camera is covered or turned away | `segundos` |
 
+## What’s in the kit
+
+This kit helps you get an alert from your camera when something changes in the part of the image you marked, so you don't have to rewatch the entire recording. Here’s what you get:
+
+**The main pieces**
+
+- **[Program that watches the video](vigia.py)**: compares each image with the initial scene, or with a photo of the empty spot, and writes an alert when a rule is met.
+- **[Six types of rules](vigia.py)**: alerts you to a line crossing, motion, something staying put in the area, level, a marked color, and a covered camera.
+- **[Image with a grid](vigia.py)**: captures a still image from your video and overlays a numbered grid, which helps you mark the area for each rule.
+- **[Rules template](regras.exemplo.yaml)**: comes with four rules filled in (line, motion, staying put, and covered camera) that you adjust to your image.
+- **[Alert report](vigia.py)**: lists, when the program finishes, the second of the video, the rule, and what happened; it also comes as a spreadsheet.
+- **[Marked-up video](vigia.py)**: saves, if you ask for it, a copy of the video with the areas, the lines, and what changed drawn on top.
+- **[Connection to another program](vigia.py)**: calls a program of yours on each alert and passes along the rule, the reason, and the second; sending it to your phone is up to you.
+
+**What's included**
+
+- **[Demo scene](demo.py)**: creates a made-up 12-second video, already set up with five rules, and lets you try things out without a camera.
+- **[Catalog of 135 ideas (in Portuguese)](CATALOGO.md)**: sorts smart camera ideas by title: the ones you can start on here and the ones that need recognition AI.
+- **[Catalog generator](catalogo.py)**: rebuilds the catalog from a text list of videos, which is included and which you can update.
+- **[Guide to building it from scratch (in Portuguese)](PLAYBOOK.md)**: shows how to build the program starting from an empty folder, with prompts to copy into the AI and tests at several stages.
+- **[Automated tests](tests/test_vigia.py)**: check five of the six rules on the made-up scene and the rejection of a badly written rule; the color rule has no test.
+
 ## The Process, from Start to Finish
 
 1. ⚙️ Download the kit with `git clone https://github.com/inematds/monitoramento-de-video && cd monitoramento-de-video`
