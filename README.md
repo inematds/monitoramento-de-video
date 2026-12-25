@@ -37,6 +37,13 @@ Baixe https://github.com/inematds/monitoramento-de-video, rode a cena de demonst
 | `cor` | uma cor aparece na área | `zona`, `hsv_min`, `hsv_max` |
 | `tampada` | a câmera escurece, é coberta ou virada | `segundos` |
 
+## Quanto custa
+
+O guia e o kit são grátis, e vigiar o vídeo não tem cobrança por uso. Você precisa ter um computador e uma câmera ou gravação. O Claude Code ou o Codex, que ajuda a instalar e marcar as áreas, é pago à parte, por assinatura: confira o preço no site oficial.
+
+- **🧠 IA:** Instala o kit com o seu sim, ajuda a marcar as áreas na imagem e escreve o arquivo de regras. Só essa conversa gasta o limite do plano.
+- **⚙️ Programa, sem IA:** Olha o vídeo, compara com o lugar parado, aplica as regras, escreve os avisos e monta o relatório. Roda no seu computador, sem gastar IA.
+
 ## O que vem no kit
 
 Este kit serve para fazer a sua câmera avisar quando algo muda no ponto da imagem que você marcou, sem você ter de rever a gravação inteira. Para isso, você recebe:

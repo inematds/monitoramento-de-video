@@ -31,6 +31,13 @@ Download https://github.com/inematds/monitoramento-de-video, run the demo scene,
 | `cor` | a color appears in the area | `zona`, `hsv_min`, `hsv_max` |
 | `tampada` | the camera image goes dark, or the camera is covered or turned away | `segundos` |
 
+## How much it costs
+
+The guide and the kit are free, and there's no usage charge for watching the video. You need a computer and a camera or a recording. Claude Code or Codex, which helps you install the kit and mark the areas, is paid separately by subscription: check the price on the official website.
+
+- **🧠 AI:** Installs the kit with your OK, helps you mark the areas on the image, and writes the rules file. Only this conversation counts against your plan's limit.
+- **⚙️ Software, no AI:** Watches the video, compares it with what the scene looks like when nothing is moving, applies the rules, writes the alerts, and builds the report. It runs on your computer without using any AI.
+
 ## What’s in the kit
 
 This kit helps you get an alert from your camera when something changes in the part of the image you marked, so you don't have to rewatch the entire recording. Here’s what you get:
